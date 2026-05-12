@@ -80,7 +80,7 @@ export default function SettingsPage() {
 
   if (loading) return (
     <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', minHeight: '100vh' }}>
-      <div style={{ fontFamily: 'Cinzel, serif', fontSize: 28, color: '#f0c040', textShadow: '0 0 20px rgba(240,192,64,0.5)' }}>Hagrit</div>
+      <div style={{ fontFamily: 'Share Tech Mono, monospace', fontSize: 22, color: '#cc0000' }}>悪魔ダッタ</div>
     </div>
   );
 
@@ -93,7 +93,7 @@ export default function SettingsPage() {
         <button onClick={() => router.back()} style={{ background: 'transparent', border: '1px solid #2d3f5a', borderRadius: 10, padding: '8px 14px', color: '#94a3b8', fontSize: 13, fontFamily: 'Nunito, sans-serif', fontWeight: 700, cursor: 'pointer' }}>
           ← 戻る
         </button>
-        <div style={{ fontFamily: 'Cinzel, serif', fontSize: 22, color: '#f0c040', textShadow: '0 0 15px rgba(240,192,64,0.4)' }}>設定</div>
+        <div style={{ fontFamily: 'Share Tech Mono, monospace', fontSize: 18, color: '#111111' }}>設定</div>
       </div>
 
       {/* ニックネーム */}
@@ -101,10 +101,10 @@ export default function SettingsPage() {
         <div style={{ fontSize: 11, color: '#94a3b8', fontWeight: 700, marginBottom: 10, fontFamily: 'Nunito, sans-serif' }}>ニックネーム</div>
         {!editingNickname ? (
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-            <div style={{ fontFamily: 'Cinzel, serif', fontSize: 18, color: '#f1f5f9' }}>{nickname}</div>
+            <div style={{ fontFamily: 'Share Tech Mono, monospace', fontSize: 16, color: '#111111' }}>{nickname}</div>
             <button
               onClick={() => { setNewNickname(nickname); setEditingNickname(true); setNicknameError(''); }}
-              style={{ padding: '6px 16px', borderRadius: 100, border: '1px solid rgba(240,192,64,0.4)', background: 'rgba(240,192,64,0.08)', color: '#f0c040', fontFamily: 'Nunito, sans-serif', fontSize: 12, fontWeight: 800, cursor: 'pointer' }}
+              style={{ padding: '6px 16px', borderRadius: 0, border: '1px solid #cc0000', background: '#ffffff', color: '#cc0000', fontFamily: 'Share Tech Mono, monospace', fontSize: 12, fontWeight: 700, cursor: 'pointer' }}
             >
               編集
             </button>
@@ -117,7 +117,7 @@ export default function SettingsPage() {
               onKeyDown={e => e.key === 'Enter' && handleSaveNickname()}
               maxLength={10}
               autoFocus
-              style={{ width: '100%', padding: '11px', borderRadius: 10, border: `1.5px solid ${nicknameError ? '#f87171' : '#f0c040'}`, background: '#0f1729', color: '#f1f5f9', fontSize: 15, fontFamily: 'Nunito, sans-serif', fontWeight: 700, marginBottom: 6, boxSizing: 'border-box' as const, outline: 'none' }}
+              style={{ width: '100%', padding: '11px', borderRadius: 10, border: `1.5px solid ${nicknameError ? '#cc0000' : '#cccccc'}`, background: '#fafafa', color: '#111111', fontSize: 15, fontFamily: 'Share Tech Mono, monospace', fontWeight: 400, marginBottom: 6, boxSizing: 'border-box' as const, outline: 'none' }}
             />
             <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: 12 }}>
               <span style={{ fontSize: 12, color: '#f87171', fontWeight: 700 }}>{nicknameError}</span>
@@ -133,7 +133,7 @@ export default function SettingsPage() {
               <button
                 onClick={handleSaveNickname}
                 disabled={!newNickname.trim() || savingNickname}
-                style={{ padding: '10px', borderRadius: 10, border: 'none', background: newNickname.trim() ? 'linear-gradient(135deg,#f0c040,#c49a20)' : '#2d3f5a', color: newNickname.trim() ? '#0f1729' : '#94a3b8', fontFamily: 'Nunito, sans-serif', fontSize: 13, fontWeight: 800, cursor: newNickname.trim() ? 'pointer' : 'not-allowed', boxShadow: newNickname.trim() ? '0 3px 0 #8a6000' : 'none' }}
+                style={{ padding: '10px', borderRadius: 0, border: 'none', background: newNickname.trim() ? '#cc0000' : '#eeeeee', color: newNickname.trim() ? '#ffffff' : '#aaaaaa', fontFamily: 'Share Tech Mono, monospace', fontSize: 13, fontWeight: 700, cursor: newNickname.trim() ? 'pointer' : 'not-allowed', boxShadow: 'none' }}
               >
                 {savingNickname ? '保存中...' : '保存する'}
               </button>
@@ -144,7 +144,7 @@ export default function SettingsPage() {
 
       {/* ブロックリスト */}
       <div style={{ background: '#1e2d4a', borderRadius: 16, padding: '16px 18px', marginBottom: 14, border: '1px solid #2d3f5a', animation: 'fadeUp 0.35s ease' }}>
-        <div style={{ fontFamily: 'Cinzel, serif', fontSize: 14, color: '#f0c040', marginBottom: 12 }}>🚫 ブロックリスト</div>
+        <div style={{ fontFamily: 'Share Tech Mono, monospace', fontSize: 13, color: '#cc0000', marginBottom: 12 }}>🚫 ブロックリスト</div>
         {blockList.length === 0 ? (
           <div style={{ fontSize: 13, color: '#94a3b8', fontWeight: 700, fontFamily: 'Nunito, sans-serif' }}>ブロックしているユーザーはいません</div>
         ) : (
@@ -152,7 +152,7 @@ export default function SettingsPage() {
             {blockList.map(b => (
               <div key={b.userId} style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', background: '#0f1729', borderRadius: 10, padding: '10px 14px', border: '1px solid #2d3f5a' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-                  <img src="https://hgdwzaqujzjrozcryprg.supabase.co/storage/v1/object/public/post-images/characters/screen%203.png?v=2" alt="" style={{ width: 24, height: 24, objectFit: 'contain' }} />
+                  <img src="https://hgdwzaqujzjrozcryprg.supabase.co/storage/v1/object/public/post-images/characters/akuma.png" alt="" style={{ width: 24, height: 24, objectFit: 'contain' }} />
                   <span style={{ fontFamily: 'Nunito, sans-serif', fontSize: 14, fontWeight: 800, color: '#f1f5f9' }}>{b.nickname}</span>
                 </div>
                 <button
@@ -170,7 +170,7 @@ export default function SettingsPage() {
 
       {/* アカウント削除 */}
       <div style={{ background: '#1e2d4a', borderRadius: 16, padding: '16px 18px', border: '1px solid rgba(248,113,113,0.2)', animation: 'fadeUp 0.4s ease' }}>
-        <div style={{ fontFamily: 'Cinzel, serif', fontSize: 14, color: '#f87171', marginBottom: 8 }}>アカウント削除</div>
+        <div style={{ fontFamily: 'Share Tech Mono, monospace', fontSize: 13, color: '#cc0000', marginBottom: 8 }}>アカウント削除</div>
         <div style={{ fontSize: 12, color: '#94a3b8', fontWeight: 700, marginBottom: 14, lineHeight: 1.7 }}>
           全ての修行記録・コメント・プロフィールが削除されます。この操作は取り消せません。
         </div>

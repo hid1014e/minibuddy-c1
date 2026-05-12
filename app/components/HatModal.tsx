@@ -16,7 +16,7 @@ function GuideStep({ num, text }: { num: number; text: string }) {
         background: 'rgba(201,168,76,0.15)',
         border: '1px solid rgba(201,168,76,0.4)',
         display: 'flex', alignItems: 'center', justifyContent: 'center',
-        fontFamily: 'Cinzel, serif', fontSize: 11, color: '#c9a84c', flexShrink: 0,
+        fontFamily: 'Share Tech Mono, monospace', fontSize: 11, color: '#cc0000', flexShrink: 0,
       }}>{num}</div>
       <p style={{
         fontFamily: 'Nunito, sans-serif', fontSize: 13,
@@ -90,8 +90,8 @@ export default function HatModal({ onDismiss }: { onDismiss: () => void }) {
       }}>
         <style>{`@keyframes hatFadeUp { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:translateY(0); } }`}</style>
 
-        <div style={{ fontFamily: 'Cinzel, serif', fontSize: 9, color: 'rgba(240,192,64,0.45)', letterSpacing: 4, textTransform: 'uppercase', marginBottom: 14 }}>保存方法の手引き</div>
-        <div style={{ fontFamily: 'Cinzel, serif', fontSize: 19, color: '#f0c040', textAlign: 'center', marginBottom: 24, lineHeight: 1.6, textShadow: '0 0 20px rgba(240,192,64,0.35)' }}>
+        <div style={{ fontFamily: 'Share Tech Mono, monospace', fontSize: 9, color: '#888888', letterSpacing: 2, textTransform: 'uppercase', marginBottom: 14 }}>保存方法の手引き</div>
+        <div style={{ fontFamily: 'Share Tech Mono, monospace', fontSize: 16, color: '#cc0000', textAlign: 'center', marginBottom: 24, lineHeight: 1.6 }}>
           迷子防止🧙の被り方
         </div>
 
@@ -100,21 +100,21 @@ export default function HatModal({ onDismiss }: { onDismiss: () => void }) {
             <GuideStep num={1} text='画面右下の … をタップ' />
             <GuideStep num={2} text='共有マーク（四角と上向き矢印）をタップ' />
             <GuideStep num={3} text='メニューを下にスクロールして「ホーム画面に追加」を選ぶ' />
-            <GuideStep num={4} text='名前を「Hagrit」にして右上「追加」で完了！' />
+            <GuideStep num={4} text='名前を「悪魔ダッタ」にして右上「追加」で完了！' />
           </>)}
           {env === 'ios-chrome' && (<>
             <GuideStep num={1} text='画面右下の … をタップ' />
             <GuideStep num={2} text='「ホーム画面に追加」を選ぶ' />
-            <GuideStep num={3} text='名前を「Hagrit」にして「追加」で完了！' />
+            <GuideStep num={3} text='名前を「悪魔ダッタ」にして「追加」で完了！' />
           </>)}
           {env === 'android-chrome' && (<>
             <GuideStep num={1} text='画面右上の ⋮ をタップ' />
             <GuideStep num={2} text='「ホーム画面に追加」または「アプリをインストール」を選ぶ' />
-            <GuideStep num={3} text='名前を「Hagrit」にして「追加」で完了！' />
+            <GuideStep num={3} text='名前を「悪魔ダッタ」にして「追加」で完了！' />
           </>)}
           {(env === 'android-other' || env === 'desktop') && (<>
             <GuideStep num={1} text='アドレスバー右の ☆ をクリック（または Ctrl+D、Mac は Cmd+D）' />
-            <GuideStep num={2} text='名前を「Hagrit」にして「完了」で保存' />
+            <GuideStep num={2} text='名前を「悪魔ダッタ」にして「完了」で保存' />
             <GuideStep num={3} text='次回からブックマークバーのワンクリックで戻れます！' />
           </>)}
         </div>
@@ -146,7 +146,7 @@ export default function HatModal({ onDismiss }: { onDismiss: () => void }) {
           borderRadius: 14,
           background: 'linear-gradient(135deg, #c9a84c, #8a6820)',
           border: 'none', color: '#0e0b1a',
-          fontFamily: 'Cinzel, serif', fontSize: 14, fontWeight: 700,
+          fontFamily: 'Share Tech Mono, monospace', fontSize: 14, fontWeight: 700,
           cursor: 'pointer', boxShadow: '0 0 20px rgba(201,168,76,0.35)',
         }}>✦ 了解、準備完了</button>
       </div>
@@ -173,10 +173,10 @@ export default function HatModal({ onDismiss }: { onDismiss: () => void }) {
         display: 'flex', flexDirection: 'column', alignItems: 'center',
       }}>
         <div style={{ fontSize: 50, marginBottom: 6, filter: 'drop-shadow(0 0 16px rgba(201,168,76,0.5))', lineHeight: 1 }}>🧙</div>
-        <div style={{ fontFamily: 'Cinzel, serif', fontSize: 9, color: 'rgba(240,192,64,0.45)', letterSpacing: 4, textTransform: 'uppercase', marginBottom: 18 }}>迷子防止</div>
+        <div style={{ fontFamily: 'Share Tech Mono, monospace', fontSize: 9, color: '#888888', letterSpacing: 2, textTransform: 'uppercase', marginBottom: 18 }}>迷子防止</div>
 
         <div style={{
-          fontFamily: 'Cinzel, serif', fontSize: 17, color: '#e8d9b0',
+          fontFamily: 'Share Tech Mono, monospace', fontSize: 15, color: '#111111',
           textAlign: 'center', lineHeight: 1.7, marginBottom: 18,
         }}>
           修行、お見事でした。

@@ -47,45 +47,45 @@ function NewChallengeForm() {
       `}</style>
 
       <div style={{ textAlign: 'center', marginBottom: showProgress ? 16 : 28, animation: 'fadeUp 0.4s ease' }}>
-        <div style={{ fontFamily: 'Cinzel, serif', fontSize: 30, color: '#f0c040', textShadow: '0 0 20px rgba(240,192,64,0.5)' }}>
-          Hagrit
+        <div style={{ fontFamily: 'Share Tech Mono, monospace', fontSize: 24, color: '#cc0000' }}>
+          悪魔ダッタ
         </div>
       </div>
 
       {showProgress && (
         <div style={{ marginBottom: 28, animation: 'fadeUp 0.45s ease' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 8 }}>
-            <span style={{ fontFamily: 'Cinzel, serif', fontSize: 11, color: '#f0c040', letterSpacing: '0.1em' }}>STEP 2 / 2</span>
+            <span style={{ fontFamily: 'Share Tech Mono, monospace', fontSize: 11, color: '#cc0000' }}>STEP 2 / 2</span>
             <span style={{ fontSize: 11, color: '#94a3b8', fontWeight: 700 }}>習慣の設定</span>
           </div>
           <div style={{ height: 4, background: 'rgba(255,255,255,0.06)', borderRadius: 100, overflow: 'hidden' }}>
-            <div style={{ height: '100%', width: '100%', background: 'linear-gradient(90deg, #f0c040, #c49a20)', borderRadius: 100, transition: 'width 0.4s ease' }} />
+            <div style={{ height: '100%', width: '100%', background: '#cc0000', borderRadius: 100, transition: 'width 0.4s ease' }} />
           </div>
         </div>
       )}
 
       <div style={{ textAlign: 'center', marginBottom: 28, animation: 'fadeUp 0.5s ease' }}>
-        <div style={{ fontSize: 52, animation: 'float 3s ease-in-out infinite', display: 'inline-block', marginBottom: 12 }}>🪄</div>
-        <div style={{ fontFamily: 'Cinzel, serif', fontSize: 20, color: '#f1f5f9', marginBottom: 8 }}>
-          習慣の魔法を解き放て
+        <img src="https://hgdwzaqujzjrozcryprg.supabase.co/storage/v1/object/public/post-images/characters/akuma.png" alt="" style={{ width: 80, height: 80, objectFit: 'contain', marginBottom: 12 }} />
+        <div style={{ fontFamily: 'Share Tech Mono, monospace', fontSize: 18, color: '#111111', marginBottom: 8 }}>
+          習慣を設定しろ
         </div>
-        <p style={{ fontSize: 14, color: '#94a3b8', lineHeight: 1.8, margin: 0 }}>
-          7日間の小さな積み重ねが<br />あなたを変える。
+        <p style={{ fontSize: 13, color: '#888888', lineHeight: 1.8, margin: 0, fontFamily: 'Share Tech Mono, monospace' }}>
+          7日間。それだけだ。
         </p>
       </div>
 
       {/* リアプレイ猿の予告バナー */}
-      <div style={{ background: 'rgba(30,45,74,0.8)', border: '1px solid rgba(167,139,250,0.25)', borderRadius: 14, padding: '12px 16px', marginBottom: 20, animation: 'fadeUp 0.55s ease', display: 'flex', alignItems: 'center', gap: 12 }}>
-        <div style={{ flexShrink: 0 }}><img src="https://hgdwzaqujzjrozcryprg.supabase.co/storage/v1/object/public/post-images/characters/monkey-wizard.png" width={40} height={40} alt="" style={{ borderRadius: 8 }} /></div>
+      <div style={{ background: '#ffffff', border: '1px solid #cccccc', borderRadius: 0, padding: '12px 16px', marginBottom: 20, animation: 'fadeUp 0.55s ease', display: 'flex', alignItems: 'center', gap: 12 }}>
+        <img src="https://hgdwzaqujzjrozcryprg.supabase.co/storage/v1/object/public/post-images/characters/sakana.png" alt="" style={{ width: 40, height: 40, objectFit: 'contain', flexShrink: 0 }} />
         <div style={{ flex: 1 }}>
-          <div style={{ fontSize: 10, color: '#a78bfa', fontFamily: 'Cinzel, serif', letterSpacing: '0.08em', marginBottom: 3 }}>リアプレイ猿より</div>
-          <div style={{ fontSize: 12, color: '#c4a8f0', fontFamily: 'Nunito, sans-serif', fontWeight: 700, lineHeight: 1.6 }}>7日後、修行の結果を届けに来るぞ。<br />楽しみにしておけ。</div>
+          <div style={{ fontSize: 10, color: '#cc0000', fontFamily: 'Share Tech Mono, monospace', marginBottom: 3 }}>悪魔より</div>
+          <div style={{ fontSize: 12, color: '#333333', fontFamily: 'Share Tech Mono, monospace', lineHeight: 1.6 }}>7日後、結果を見に来る。<br />逃げるなよ。</div>
         </div>
       </div>
 
       {/* テーマ選択 */}
-      <div style={{ background: '#1e2d4a', borderRadius: 20, padding: 20, marginBottom: 14, animation: 'fadeUp 0.6s ease', border: '1px solid #2d3f5a' }}>
-        <div style={{ fontFamily: 'Cinzel, serif', fontSize: 13, color: '#f0c040', marginBottom: 14, letterSpacing: '0.05em' }}>
+      <div style={{ background: '#ffffff', borderRadius: 0, padding: 20, marginBottom: 14, animation: 'fadeUp 0.6s ease', border: '1px solid #cccccc' }}>
+        <div style={{ fontFamily: 'Share Tech Mono, monospace', fontSize: 13, color: '#cc0000', marginBottom: 14 }}>
           カテゴリ <span style={{ fontSize: 11, fontFamily: 'Nunito, sans-serif', color: '#94a3b8', fontWeight: 600 }}>（任意）</span>
         </div>
         <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: 10 }}>
@@ -99,8 +99,8 @@ function NewChallengeForm() {
       </div>
 
       {/* 目標入力 */}
-      <div style={{ background: '#1e2d4a', borderRadius: 20, padding: 20, marginBottom: 20, animation: 'fadeUp 0.65s ease', border: '1px solid #2d3f5a' }}>
-        <div style={{ fontFamily: 'Cinzel, serif', fontSize: 13, color: '#f0c040', marginBottom: 4, letterSpacing: '0.05em' }}>
+      <div style={{ background: '#ffffff', borderRadius: 0, padding: 20, marginBottom: 20, animation: 'fadeUp 0.65s ease', border: '1px solid #cccccc' }}>
+        <div style={{ fontFamily: 'Share Tech Mono, monospace', fontSize: 13, color: '#cc0000', marginBottom: 4 }}>
           7日間の目標 <span style={{ fontSize: 11, fontFamily: 'Nunito, sans-serif', color: '#f87171', fontWeight: 700 }}>必須</span>
         </div>
         <div style={{ fontSize: 12, color: '#94a3b8', fontWeight: 700, marginBottom: 12 }}>
@@ -112,13 +112,13 @@ function NewChallengeForm() {
           onKeyDown={e => e.key === 'Enter' && handleStart()}
           placeholder="具体的な目標を入力"
           maxLength={40}
-          style={{ width: '100%', padding: '14px 16px', border: `1.5px solid ${canStart ? (selectedThemeData?.border ?? '#34d399') : '#2d3f5a'}`, borderRadius: 12, fontSize: 15, fontFamily: 'Nunito, sans-serif', fontWeight: 700, color: '#f1f5f9', background: '#0f1729', transition: 'all 0.15s', boxSizing: 'border-box' as const, outline: 'none' }}
+          style={{ width: '100%', padding: '14px 16px', border: `1.5px solid ${canStart ? (selectedThemeData?.border ?? '#34d399') : '#2d3f5a'}`, borderRadius: 12, fontSize: 15, fontFamily: 'Nunito, sans-serif', fontWeight: 700, color: '#111111', background: '#fafafa', transition: 'all 0.15s', boxSizing: 'border-box' as const, outline: 'none' }}
         />
         <div style={{ textAlign: 'right', fontSize: 11, color: '#94a3b8', fontWeight: 700, marginTop: 6 }}>{goal.length}/40</div>
       </div>
 
-      <button onClick={handleStart} disabled={!canStart || loading} className="start-btn" style={{ width: '100%', padding: '17px', borderRadius: 16, border: 'none', background: (!canStart || loading) ? '#1e2d4a' : 'linear-gradient(135deg, #f0c040, #c49a20)', color: (!canStart || loading) ? '#2d3f5a' : '#0f1729', fontFamily: 'Cinzel, serif', fontSize: 17, fontWeight: 700, cursor: (!canStart || loading) ? 'not-allowed' : 'pointer', boxShadow: (!canStart || loading) ? 'none' : '0 6px 0 #8a6000, 0 0 30px rgba(240,192,64,0.3)', transition: 'all 0.15s', animation: 'fadeUp 0.7s ease', letterSpacing: '0.05em' }}>
-        {loading ? '起動中...' : selectedThemeData ? `${selectedThemeData.icon} 修行開始！` : '✦ 修行開始！'}
+      <button onClick={handleStart} disabled={!canStart || loading} className="start-btn" style={{ width: '100%', padding: '17px', borderRadius: 0, border: 'none', background: (!canStart || loading) ? '#eeeeee' : '#cc0000', color: (!canStart || loading) ? '#aaaaaa' : '#ffffff', fontFamily: 'Share Tech Mono, monospace', fontSize: 15, fontWeight: 700, cursor: (!canStart || loading) ? 'not-allowed' : 'pointer', boxShadow: 'none', transition: 'all 0.15s', animation: 'fadeUp 0.7s ease' }}>
+        {loading ? 'loading...' : selectedThemeData ? `${selectedThemeData.icon} 始める` : '始める'}
       </button>
     </div>
   );

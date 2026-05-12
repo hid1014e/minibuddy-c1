@@ -146,7 +146,7 @@ function CommentSection({ postId, myUserId }: { postId: string; myUserId: string
         <button
           onClick={send}
           disabled={!input.trim() || sending}
-          style={{ padding: '8px 14px', borderRadius: 10, border: 'none', background: input.trim() ? 'linear-gradient(135deg,#f0c040,#c49a20)' : '#2d3f5a', color: input.trim() ? '#0f1729' : '#94a3b8', fontFamily: 'Nunito, sans-serif', fontSize: 13, fontWeight: 800, cursor: input.trim() ? 'pointer' : 'not-allowed' }}
+          style={{ padding: '8px 14px', borderRadius: 0, border: 'none', background: input.trim() ? '#cc0000' : '#eeeeee', color: input.trim() ? '#ffffff' : '#aaaaaa', fontFamily: 'Share Tech Mono, monospace', fontSize: 13, fontWeight: 700, cursor: input.trim() ? 'pointer' : 'not-allowed' }}
         >
           {sending ? '...' : '送信'}
         </button>
@@ -437,11 +437,11 @@ export default function ChallengePage() {
       `}</style>
 
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 16 }}>
-        <div style={{ fontFamily: 'Cinzel, serif', fontSize: 24, color: '#f0c040', textShadow: '0 0 15px rgba(240,192,64,0.4)' }}>Hagrit</div>
+        <div style={{ fontFamily: 'Share Tech Mono, monospace', fontSize: 24, color: '#cc0000' }}>悪魔ダッタ</div>
         <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
           {myNickname && (
             <button onClick={() => router.push('/settings')} style={{ background: 'rgba(240,192,64,0.08)', border: '1px solid rgba(240,192,64,0.25)', borderRadius: 100, padding: '5px 12px', fontSize: 12, color: '#f0c040', fontWeight: 800, fontFamily: 'Nunito, sans-serif', cursor: 'pointer' }}>
-              <img src="https://hgdwzaqujzjrozcryprg.supabase.co/storage/v1/object/public/post-images/characters/screen%203.png?v=2" alt="" style={{ width: 18, height: 18, objectFit: 'contain', verticalAlign: 'middle' }} /> {myNickname}
+              <img src="https://hgdwzaqujzjrozcryprg.supabase.co/storage/v1/object/public/post-images/characters/akuma.png" alt="" style={{ width: 18, height: 18, objectFit: 'contain', verticalAlign: 'middle' }} /> {myNickname}
             </button>
           )}
         </div>
@@ -481,7 +481,7 @@ export default function ChallengePage() {
                 <button
                   onClick={handleGoalSave}
                   disabled={!goalInput.trim() || goalSaving}
-                  style={{ flex: 1, padding: '8px', borderRadius: 10, border: 'none', background: (!goalInput.trim() || goalSaving) ? '#2d3f5a' : 'linear-gradient(135deg,#f0c040,#c49a20)', color: (!goalInput.trim() || goalSaving) ? '#94a3b8' : '#0f1729', fontFamily: 'Nunito, sans-serif', fontSize: 13, fontWeight: 800, cursor: (!goalInput.trim() || goalSaving) ? 'not-allowed' : 'pointer' }}
+                  style={{ flex: 1, padding: '8px', borderRadius: 0, border: 'none', background: (!goalInput.trim() || goalSaving) ? '#eeeeee' : '#cc0000', color: (!goalInput.trim() || goalSaving) ? '#aaaaaa' : '#ffffff', fontFamily: 'Share Tech Mono, monospace', fontSize: 13, fontWeight: 700, cursor: (!goalInput.trim() || goalSaving) ? 'not-allowed' : 'pointer' }}
                 >{goalSaving ? '保存中...' : '✦ 保存'}</button>
               </div>
             </div>
@@ -512,7 +512,7 @@ export default function ChallengePage() {
             const isDone = day?.status === 'done';
             const isNotDone = day?.status === 'not_done';
             return (
-              <div key={i} style={{ width: 34, height: 34, borderRadius: 10, background: isDone ? 'linear-gradient(135deg,#f0c040,#c49a20)' : isNotDone ? 'rgba(248,113,113,0.15)' : isToday ? 'rgba(240,192,64,0.1)' : 'rgba(255,255,255,0.03)', border: `1.5px solid ${isDone ? '#f0c040' : isNotDone ? '#f87171' : isToday ? 'rgba(240,192,64,0.5)' : '#2d3f5a'}`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'Cinzel, serif', fontSize: 11, color: isDone ? '#0f1729' : isToday ? '#f0c040' : '#94a3b8', animation: isToday && !day ? 'pulse 2s ease-in-out infinite' : 'none' }}>
+              <div key={i} style={{ width: 34, height: 34, borderRadius: 0, background: isDone ? '#cc0000' : isNotDone ? '#ffeeee' : isToday ? '#fff0f0' : '#f5f5f5', border: `1.5px solid ${isDone ? '#cc0000' : isNotDone ? '#cc0000' : isToday ? '#cc0000' : '#cccccc'}`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'Share Tech Mono, monospace', fontSize: 11, color: isDone ? '#ffffff' : isToday ? '#cc0000' : '#888888', animation: isToday && !day ? 'pulse 2s ease-in-out infinite' : 'none' }}>
                 {isDone ? '✦' : isNotDone ? '✕' : i + 1}
               </div>
             );
@@ -584,7 +584,7 @@ export default function ChallengePage() {
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
             <button onClick={closeForm} style={{ padding: '11px', borderRadius: 10, border: '1px solid #2d3f5a', background: 'transparent', color: '#94a3b8', fontFamily: 'Nunito, sans-serif', fontSize: 13, fontWeight: 800, cursor: 'pointer' }}>キャンセル</button>
             <button onClick={handleSave} disabled={!plan.trim() || !status || saving}
-              style={{ padding: '11px', borderRadius: 10, border: 'none', background: (!plan.trim() || !status || saving) ? '#2d3f5a' : 'linear-gradient(135deg,#f0c040,#c49a20)', color: (!plan.trim() || !status || saving) ? '#94a3b8' : '#0f1729', fontFamily: 'Nunito, sans-serif', fontSize: 13, fontWeight: 800, cursor: (!plan.trim() || !status || saving) ? 'not-allowed' : 'pointer' }}>
+              style={{ padding: '11px', borderRadius: 0, border: 'none', background: (!plan.trim() || !status || saving) ? '#eeeeee' : '#cc0000', color: (!plan.trim() || !status || saving) ? '#aaaaaa' : '#ffffff', fontFamily: 'Share Tech Mono, monospace', fontSize: 13, fontWeight: 700, cursor: (!plan.trim() || !status || saving) ? 'not-allowed' : 'pointer' }}>
               {saving ? '記録中...' : '✦ 記録する'}
             </button>
           </div>
@@ -592,7 +592,7 @@ export default function ChallengePage() {
       )}
 
       <div style={{ marginBottom: 14 }}>
-        <div style={{ fontFamily: 'Cinzel, serif', fontSize: 13, color: '#94a3b8', marginBottom: 10 }}>修行ログ 📜</div>
+        <div style={{ fontFamily: 'Share Tech Mono, monospace', fontSize: 13, color: '#888888', marginBottom: 10 }}>修行ログ 📜</div>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
           {Array.from({ length: 7 }, (_, i) => {
             const day = days.find(d => d.day_number === i + 1);
@@ -624,14 +624,14 @@ export default function ChallengePage() {
                     });
                   }}
                   style={{ background: isDone ? 'rgba(240,192,64,0.06)' : isNotDone ? 'rgba(248,113,113,0.05)' : 'rgba(255,255,255,0.02)', border: `1px solid ${isDone ? 'rgba(240,192,64,0.25)' : isNotDone ? 'rgba(248,113,113,0.25)' : '#2d3f5a'}`, borderRadius: day?.image_url ? '12px 12px 0 0' : 12, padding: '10px 14px', display: 'flex', alignItems: 'center', gap: 10, opacity: !day && !isToday ? 0.4 : 1, cursor: (isDone || isNotDone) ? 'pointer' : 'default' }}>
-                  <div style={{ width: 26, height: 26, borderRadius: 8, background: isDone ? 'linear-gradient(135deg,#f0c040,#c49a20)' : '#0f1729', border: `1px solid ${isDone ? '#f0c040' : isNotDone ? '#f87171' : '#2d3f5a'}`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'Cinzel, serif', fontSize: 11, color: isDone ? '#0f1729' : '#94a3b8', flexShrink: 0 }}>
+                  <div style={{ width: 26, height: 26, borderRadius: 0, background: isDone ? '#cc0000' : '#f5f5f5', border: `1px solid ${isDone ? '#cc0000' : isNotDone ? '#cc0000' : '#cccccc'}`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'Share Tech Mono, monospace', fontSize: 11, color: isDone ? '#ffffff' : '#888888', flexShrink: 0 }}>
                     {i + 1}
                   </div>
                   <div style={{ flex: 1, fontSize: 13, fontWeight: 700, color: day ? '#f1f5f9' : '#94a3b8', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', fontFamily: 'Nunito, sans-serif' }}>
                     {day?.plan ?? (isToday ? '今日の記録待ち...' : '未記録')}
                   </div>
                   {day && <button onClick={(e) => { e.stopPropagation(); openEditForm(day); }} style={{ fontSize: 11, color: '#94a3b8', background: 'transparent', border: '1px solid #2d3f5a', borderRadius: 6, padding: '3px 8px', cursor: 'pointer', fontFamily: 'Nunito, sans-serif', fontWeight: 700 }}>編集</button>}
-                  <span style={{ fontSize: 13, flexShrink: 0, color: isDone ? '#f0c040' : '#f87171' }}>{isDone ? '✦' : isNotDone ? '✕' : ''}</span>
+                  <span style={{ fontSize: 13, flexShrink: 0, color: isDone ? '#cc0000' : '#888888' }}>{isDone ? '✓' : isNotDone ? '✕' : ''}</span>
                 </div>
                 {day?.image_url && (
                   <img src={day.image_url} alt="" style={{ width: '100%', borderRadius: '0 0 12px 12px', maxHeight: 180, objectFit: 'cover', display: 'block' }} />
@@ -643,7 +643,7 @@ export default function ChallengePage() {
       </div>
 
       <div style={{ marginBottom: 14 }}>
-        <div style={{ fontFamily: 'Cinzel, serif', fontSize: 13, color: '#94a3b8', marginBottom: 10 }}>仲間の気配 🌙</div>
+        <div style={{ fontFamily: 'Share Tech Mono, monospace', fontSize: 13, color: '#888888', marginBottom: 10 }}>仲間の気配 🌙</div>
         {posts.length === 0 ? (
           <div style={{ background: '#1e2d4a', borderRadius: 14, padding: '20px', textAlign: 'center', border: '1px solid #2d3f5a', color: '#94a3b8', fontSize: 13, fontWeight: 700 }}>
             まだ仲間がいません

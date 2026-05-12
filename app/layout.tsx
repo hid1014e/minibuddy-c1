@@ -3,14 +3,14 @@ import './globals.css';
 import MirrorButton from './components/MirrorButton';
 
 export const metadata: Metadata = {
-  title: 'Hagrit',
+  title: '悪魔ダッタ',
   description: '7日チャレンジ',
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="ja">
-      <body style={{ background: '#1a0a2e', minHeight: '100vh' }}>
+      <body style={{ background: '#0a0a0a', minHeight: '100vh' }}>
         <a
           href="https://forms.gle/vnipBGp67zjsTj9W7"
           target="_blank"

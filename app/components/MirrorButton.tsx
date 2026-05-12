@@ -99,7 +99,7 @@ export default function MirrorButton() {
               display: 'flex', alignItems: 'center', gap: '10px', zIndex: 1,
             }}>
               <span style={{ fontSize: '22px' }}>🪞</span>
-              <span style={{ fontFamily: 'Cinzel, Georgia, serif', fontSize: '16px', color: '#d4b8ff', letterSpacing: '0.04em', flex: 1 }}>
+              <span style={{ fontFamily: 'Share Tech Mono, monospace', fontSize: '14px', color: '#cc0000', flex: 1 }}>
                 未来を映す鏡
               </span>
               <button
@@ -114,7 +114,7 @@ export default function MirrorButton() {
             </div>
 
             <p style={{ padding: '10px 20px 4px', fontSize: '11px', color: '#6b5590', letterSpacing: '0.08em', textTransform: 'uppercase' }}>
-              Hagrit の世界に訪れるもの
+              悪魔ダッタ に訪れるもの
             </p>
 
             {(Object.entries(MIRROR_DATA) as [string, { icon: string; name: string; desc: string }[]][]).map(([section, items], si) => (

@@ -132,23 +132,22 @@ export default function Home() {
 
         <div style={{ animation: 'fadeUp 0.6s ease', marginBottom: '8px' }}>
           <div style={{
-            fontFamily: 'Cinzel, serif', fontSize: '32px',
-            color: '#f0c040', textShadow: '0 0 20px rgba(240,192,64,0.5)',
-            letterSpacing: '0.05em',
-          }}>Hagrit</div>
+            fontFamily: 'Share Tech Mono, monospace', fontSize: '28px',
+            color: '#cc0000', letterSpacing: '0.08em',
+          }}>悪魔ダッタ</div>
         </div>
 
         <div style={{
           animation: 'fadeUp 0.7s ease', marginBottom: '40px',
-          fontSize: '15px', color: '#c4a8f0',
-          fontFamily: 'Nunito, sans-serif', fontWeight: 700,
-          lineHeight: 1.7,
+          fontSize: '13px', color: '#555555',
+          fontFamily: 'Share Tech Mono, monospace',
+          lineHeight: 1.9,
         }}>
-          7日間、仲間の気配を感じながら<br />習慣をやり切ろう
+          7日間。<br />それだけです。
         </div>
 
         <div style={{
-          display: 'flex', flexDirection: 'column', gap: '16px',
+          display: 'flex', flexDirection: 'column', gap: '12px',
           width: '100%', maxWidth: '320px',
           animation: 'fadeUp 0.8s ease',
         }}>
@@ -159,28 +158,28 @@ export default function Home() {
             }}
             style={{
               padding: '20px 24px',
-              borderRadius: '16px',
-              border: '2px solid rgba(240,192,64,0.4)',
-              background: 'linear-gradient(135deg, rgba(240,192,64,0.15), rgba(240,192,64,0.05))',
-              color: '#f0c040',
-              fontFamily: 'Nunito, sans-serif',
+              borderRadius: '0px',
+              border: '2px solid #cc0000',
+              background: '#ffffff',
+              color: '#cc0000',
+              fontFamily: 'Share Tech Mono, monospace',
               cursor: 'pointer',
               textAlign: 'left',
               position: 'relative',
             }}
           >
             <div style={{
-              position: 'absolute', top: '-10px', left: '16px',
-              background: 'linear-gradient(135deg, #f0c040, #c49a20)',
-              color: '#0f1729', fontSize: '11px', fontWeight: 800,
-              padding: '2px 10px', borderRadius: '100px',
-              fontFamily: 'Cinzel, serif', letterSpacing: '0.05em',
-            }}>おすすめ</div>
-            <div style={{ fontSize: '20px', fontWeight: 800, marginBottom: '4px' }}>
-              ⏱ まずは5分だけやってみる
+              position: 'absolute', top: '-10px', left: '12px',
+              background: '#cc0000',
+              color: '#ffffff', fontSize: '10px', fontWeight: 700,
+              padding: '2px 8px',
+              fontFamily: 'Share Tech Mono, monospace', letterSpacing: '0.08em',
+            }}>推奨</div>
+            <div style={{ fontSize: '15px', fontWeight: 700, marginBottom: '4px' }}>
+              👁 とりあえず5分やれ
             </div>
-            <div style={{ fontSize: '13px', color: '#c4a8f0', fontWeight: 600 }}>
-              タイマーを使って今すぐスタート
+            <div style={{ fontSize: '11px', color: '#888888' }}>
+              タイマーが動く。あとは知らない。
             </div>
           </button>
 
@@ -191,19 +190,19 @@ export default function Home() {
             }}
             style={{
               padding: '18px 24px',
-              borderRadius: '16px',
-              border: '1px solid rgba(196,168,240,0.2)',
-              background: 'rgba(196,168,240,0.05)',
-              color: '#c4a8f0',
-              fontFamily: 'Nunito, sans-serif',
+              borderRadius: '0px',
+              border: '1px solid #cccccc',
+              background: '#f5f5f5',
+              color: '#333333',
+              fontFamily: 'Share Tech Mono, monospace',
               cursor: 'pointer',
               textAlign: 'left',
             }}
           >
-            <div style={{ fontSize: '18px', fontWeight: 800, marginBottom: '4px' }}>
-              🔮 自由に設定する
+            <div style={{ fontSize: '14px', fontWeight: 700, marginBottom: '4px' }}>
+              自分で設定する
             </div>
-            <div style={{ fontSize: '13px', color: '#7a6a9a', fontWeight: 600 }}>
+            <div style={{ fontSize: '11px', color: '#888888' }}>
               ニックネームと習慣を自分で決める
             </div>
           </button>
@@ -259,7 +258,7 @@ export default function Home() {
           letterSpacing: '0.1em', marginBottom: '20px',
           animation: 'broomFadeIn 0.6s ease', opacity: 0.85,
         }}>
-          🦁 レオ総裁のお屋敷より
+          👁 悪魔ダッタより
         </div>
 
         <div style={{
@@ -271,21 +270,19 @@ export default function Home() {
 
         <div style={{ animation: 'broomFadeIn 0.7s ease', marginBottom: '32px' }}>
           <div style={{
-            fontFamily: 'Cinzel, serif', fontSize: '22px',
-            color: '#f0c040', marginBottom: '12px',
-            textShadow: '0 0 20px rgba(240,192,64,0.5)',
+            fontFamily: 'Share Tech Mono, monospace', fontSize: '18px',
+            color: '#cc0000', marginBottom: '12px',
             letterSpacing: '0.05em',
           }}>
-            イチジホウキ
+            一時ホウキ
           </div>
           <div style={{
-            fontSize: '14px', color: '#c4a8f0',
-            fontFamily: 'Nunito, sans-serif', fontWeight: 700,
-            lineHeight: 1.7, maxWidth: '280px',
+            fontSize: '13px', color: '#555555',
+            fontFamily: 'Share Tech Mono, monospace',
+            lineHeight: 1.9, maxWidth: '280px',
           }}>
-            お主の帰還を待っておったぞ。<br />
-            レオ総裁のお屋敷より、<br />
-            特別なホウキを授けよう。
+            戻ってきたのか。<br />
+            まあ受け取れ。
           </div>
         </div>
 
@@ -326,8 +323,8 @@ export default function Home() {
   return (
     <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', minHeight: '100vh' }}>
       <div style={{ textAlign: 'center' }}>
-        <div style={{ fontFamily: 'Cinzel, serif', fontSize: 30, color: '#f0c040', textShadow: '0 0 20px rgba(240,192,64,0.5)', marginBottom: 12 }}>Hagrit</div>
-        <div style={{ color: '#94a3b8', fontSize: 14, fontWeight: 700 }}>読み込み中...</div>
+        <div style={{ fontFamily: 'Share Tech Mono, monospace', fontSize: 24, color: '#cc0000', marginBottom: 12 }}>悪魔ダッタ</div>
+        <div style={{ color: '#888888', fontSize: 12 }}>loading_</div>
       </div>
     </div>
   );

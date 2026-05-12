@@ -197,13 +197,13 @@ export default function QuickStartPage() {
   // ── タイマー画面 ──────────────────────────────────────────
   if (phase === 'timer') {
     return (
-      <div className="min-h-screen bg-[#0e0b1a] flex flex-col items-center justify-center px-4 pb-8">
-        <p className="text-amber-300/60 text-xs tracking-widest uppercase mb-3 font-light">
-          5 minute quest
+      <div style={{ position: 'fixed', inset: 0, background: '#0a0a0a', overflowY: 'auto', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', padding: '0 16px 32px', color: '#ffffff' }}>
+        <p style={{ color: 'rgba(252,211,77,0.6)', fontSize: '11px', letterSpacing: '0.2em', textTransform: 'uppercase', marginBottom: '12px', fontWeight: 300 }}>
+          5 min // running
         </p>
-        <h1 className="text-white text-xl font-semibold mb-6 tracking-wide text-center leading-relaxed">
-          5分だけ。<br />
-          <span className="text-white/40 text-base font-normal">人は大体5分なら騙せます</span>
+        <h1 style={{ color: '#ffffff', fontFamily: 'Share Tech Mono, monospace', fontSize: '20px', fontWeight: 600, marginBottom: '24px', textAlign: 'center', lineHeight: 1.6 }}>
+          動いてる。<br />
+          <span style={{color:'#aaaaaa', fontSize:'14px', fontWeight:400}}>逃げ場はない</span>
         </h1>
 
         {/* タイマーリング */}
@@ -302,7 +302,7 @@ export default function QuickStartPage() {
   // ── 保存中 ──────────────────────────────────────────
   if (phase === 'saving') {
     return (
-      <div className="min-h-screen bg-[#0e0b1a] flex flex-col items-center justify-center gap-4">
+      <div className="min-h-screen bg-[#0a0a0a] flex flex-col items-center justify-center gap-4">
         <div className="w-10 h-10 rounded-full border-2 border-amber-400 border-t-transparent animate-spin" />
         <p className="text-white/50 text-sm tracking-wide">記録しています…</p>
       </div>
@@ -312,7 +312,7 @@ export default function QuickStartPage() {
   // ── 完了画面 ──────────────────────────────────────────
   if (phase === 'done') {
     return (
-      <div className="min-h-screen bg-[#0e0b1a] flex flex-col items-center justify-center px-6">
+      <div className="min-h-screen bg-[#0a0a0a] flex flex-col items-center justify-center px-6">
         <style>{`
           @keyframes fadeUp {
             from { opacity: 0; transform: translateY(16px); }
@@ -353,7 +353,7 @@ export default function QuickStartPage() {
               marginBottom: '8px',
             }}
           >
-            お疲れ様でした☕️
+            やったな。
           </h1>
           <p style={{ color: 'rgba(255,255,255,0.35)', fontSize: '14px' }}>1日目を刻んだ</p>
         </div>
@@ -412,7 +412,7 @@ export default function QuickStartPage() {
                 <span style={{ fontSize: '22px', filter: 'drop-shadow(0 0 8px rgba(52,211,153,0.5))' }}>🚀</span>
                 <span style={{ color: 'rgba(255,255,255,0.55)', fontSize: '15px' }}>チャレンジ</span>
               </div>
-              <span style={{ color: 'rgba(255,255,255,0.75)', fontSize: '15px', fontWeight: 600 }}>7日間スタート</span>
+              <span style={{ color: '#ffffff', fontSize: '15px', fontWeight: 700, fontFamily: 'Share Tech Mono, monospace' }}>7日間、始める</span>
             </div>
           </div>
         </div>
@@ -453,7 +453,7 @@ export default function QuickStartPage() {
   const hintText = selectedActivity && selectedActivity !== 'other' ? EXAMPLE_HINTS[selectedActivity] : null;
 
   return (
-    <div className="min-h-screen bg-[#0e0b1a] flex flex-col px-5 pt-12 pb-24">
+    <div className="min-h-screen bg-[#0a0a0a] flex flex-col px-5 pt-12 pb-24">
       {/* ── 達成バナー ── */}
       <div className="mb-10">
         <div
@@ -494,9 +494,9 @@ export default function QuickStartPage() {
               textShadow: 'none',
             }}
           >
-            お疲れ様でした！
+            終わった。えらい。
           </h1>
-          <p style={{ color: 'rgba(255,255,255,0.5)', fontSize: '13px' }}>2問だけ答えて、チャレンジを始める</p>
+          <p style={{ color: '#888888', fontSize: '12px', fontFamily: 'Share Tech Mono, monospace' }}>2問答えろ。それだけだ。</p>
         </div>
       </div>
 

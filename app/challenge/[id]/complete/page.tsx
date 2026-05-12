@@ -67,7 +67,7 @@ export default function CompletePage() {
       <style>{css}</style>
 
       <div style={{ textAlign: 'center', marginBottom: 20, animation: 'fadeUp 0.3s ease' }}>
-        <div style={{ fontFamily: 'Cinzel, serif', fontSize: 28, color: '#f0c040', textShadow: '0 0 20px rgba(240,192,64,0.5)' }}>Hagrit</div>
+        <div style={{ fontFamily: 'Share Tech Mono, monospace', fontSize: 22, color: '#cc0000' }}>悪魔ダッタ</div>
       </div>
 
       {/* スクショカード */}
@@ -75,18 +75,18 @@ export default function CompletePage() {
 
         {/* 1: トロフィー＋大きい達成数 */}
         <div style={{ fontSize: 64, animation: 'celebrate 0.6s ease, float 3s 0.6s ease-in-out infinite', display: 'inline-block', marginBottom: 10 }}>{hero.emoji}</div>
-        <div style={{ fontFamily: 'Cinzel, serif', fontSize: 48, color: '#f1f5f9', lineHeight: 1, marginBottom: 4 }}>{hero.badge}</div>
-        <div style={{ fontFamily: 'Cinzel, serif', fontSize: 14, color: hero.color, letterSpacing: '0.08em', marginBottom: 18 }}>7日修行終了</div>
+        <div style={{ fontFamily: 'Share Tech Mono, monospace', fontSize: 48, color: '#111111', lineHeight: 1, marginBottom: 4 }}>{hero.badge}</div>
+        <div style={{ fontFamily: 'Share Tech Mono, monospace', fontSize: 13, color: '#cc0000', marginBottom: 18 }}>7日// 完了</div>
         <div style={{ display: 'flex', justifyContent: 'center', gap: 6, marginBottom: 20 }}>
           {Array.from({ length: 7 }, (_, i) => (
-            <span key={i} style={{ fontSize: 16, opacity: i < doneCount ? 1 : 0.15, color: '#f0c040' }}>✦</span>
+            <span key={i} style={{ fontSize: 16, opacity: i < doneCount ? 1 : 0.15, color: '#cc0000' }}>▪</span>
           ))}
         </div>
 
         {/* 2: 猿コメント */}
         <div style={{ display: 'flex', alignItems: 'center', gap: 10, background: 'rgba(15,23,41,0.5)', borderRadius: 12, padding: '12px 14px', marginBottom: 20, textAlign: 'left' }}>
           <img
-            src="https://hgdwzaqujzjrozcryprg.supabase.co/storage/v1/object/public/post-images/characters/monkey-wizard.png"
+            src="https://hgdwzaqujzjrozcryprg.supabase.co/storage/v1/object/public/post-images/characters/sakana.png"
             alt="リアプレイ猿"
             style={{ width: 52, height: 52, objectFit: 'contain', flexShrink: 0, animation: 'monkeyBounce 2s ease-in-out infinite', filter: 'drop-shadow(0 2px 6px rgba(0,0,0,0.5))' }}
           />
@@ -95,11 +95,11 @@ export default function CompletePage() {
 
         {/* 3: 要約 */}
         <div style={{ background: 'rgba(15,23,41,0.45)', borderRadius: 14, padding: '14px 16px', marginBottom: 20, textAlign: 'left' }}>
-          <div style={{ fontFamily: 'Cinzel, serif', fontSize: 11, color: '#94a3b8', letterSpacing: '0.08em', marginBottom: 10 }}>— SUMMARY —</div>
+          <div style={{ fontFamily: 'Share Tech Mono, monospace', fontSize: 11, color: '#888888', marginBottom: 10 }}>// SUMMARY</div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
               <span style={{ fontSize: 12, color: '#94a3b8', fontFamily: 'Nunito, sans-serif', fontWeight: 700 }}>できた日数</span>
-              <span style={{ fontSize: 16, color: hero.color, fontFamily: 'Cinzel, serif', fontWeight: 700 }}>{doneCount} / 7 日</span>
+              <span style={{ fontSize: 16, color: '#cc0000', fontFamily: 'Share Tech Mono, monospace', fontWeight: 700 }}>{doneCount} / 7 日</span>
             </div>
             {topCategory && (
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
@@ -110,14 +110,14 @@ export default function CompletePage() {
             {nextStep && (
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 8 }}>
                 <span style={{ fontSize: 12, color: '#94a3b8', fontFamily: 'Nunito, sans-serif', fontWeight: 700, flexShrink: 0 }}>明日の一手</span>
-                <span style={{ fontSize: 12, color: '#f0c040', fontFamily: 'Nunito, sans-serif', fontWeight: 700, textAlign: 'right', lineHeight: 1.5 }}>{nextStep}</span>
+                <span style={{ fontSize: 12, color: '#cc0000', fontFamily: 'Share Tech Mono, monospace', fontWeight: 700, textAlign: 'right' as const, lineHeight: 1.5 }}>{nextStep}</span>
               </div>
             )}
           </div>
         </div>
 
         {/* 4: 次の修行へ */}
-        <button onClick={handleRetry} style={{ width: '100%', padding: '15px', borderRadius: 12, border: '1px solid rgba(240,192,64,0.4)', background: 'rgba(240,192,64,0.1)', color: '#f0c040', fontFamily: 'Cinzel, serif', fontSize: 14, cursor: 'pointer', letterSpacing: '0.03em', fontWeight: 700 }}>
+        <button onClick={handleRetry} style={{ width: '100%', padding: '15px', borderRadius: 0, border: '1px solid #cc0000', background: '#ffffff', color: '#cc0000', fontFamily: 'Share Tech Mono, monospace', fontSize: 14, cursor: 'pointer', fontWeight: 700 }}>
           {retryLabel}
         </button>
       </div>
@@ -136,14 +136,14 @@ export default function CompletePage() {
 
           {/* 称号バッジ */}
           <div style={{ textAlign: 'center', marginBottom: 16 }}>
-            <div style={{ display: 'inline-block', background: 'rgba(240,192,64,0.08)', border: '1px solid rgba(240,192,64,0.35)', borderRadius: 100, padding: '8px 20px', fontFamily: 'Cinzel, serif', fontSize: 14, color: '#f0c040', animation: 'shimmer 2.5s ease-in-out infinite', letterSpacing: '0.05em' }}>
+            <div style={{ display: 'inline-block', background: '#fff0f0', border: '1px solid #cc0000', borderRadius: 0, padding: '8px 20px', fontFamily: 'Share Tech Mono, monospace', fontSize: 13, color: '#cc0000' }}>
               {titleData.emoji} {titleData.title} — {streakWeeks}週達成
             </div>
           </div>
 
           {/* 修行ログ全文 */}
           <div style={{ marginBottom: 14 }}>
-            <div style={{ fontFamily: 'Cinzel, serif', fontSize: 13, color: '#94a3b8', marginBottom: 10, letterSpacing: '0.05em' }}>修行ログ 📜</div>
+            <div style={{ fontFamily: 'Share Tech Mono, monospace', fontSize: 13, color: '#888888', marginBottom: 10 }}>修行ログ 📜</div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
               {Array.from({ length: 7 }, (_, i) => {
                 const d = days.find(x => x.day_number === i + 1);
@@ -151,13 +151,13 @@ export default function CompletePage() {
                 const isNotDone = d?.status === 'not_done';
                 return (
                   <div key={i} style={{ background: isDone ? 'rgba(240,192,64,0.06)' : isNotDone ? 'rgba(248,113,113,0.05)' : 'rgba(255,255,255,0.02)', border: '1px solid ' + (isDone ? 'rgba(240,192,64,0.25)' : isNotDone ? 'rgba(248,113,113,0.2)' : '#2d3f5a'), borderRadius: 12, padding: '10px 14px', display: 'flex', alignItems: 'center', gap: 10, opacity: d ? 1 : 0.4 }}>
-                    <div style={{ width: 26, height: 26, borderRadius: 8, background: isDone ? 'linear-gradient(135deg,#f0c040,#c49a20)' : '#0f1729', border: '1px solid ' + (isDone ? '#f0c040' : isNotDone ? '#f87171' : '#2d3f5a'), display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'Cinzel, serif', fontSize: 11, color: isDone ? '#0f1729' : '#94a3b8', flexShrink: 0 }}>
+                    <div style={{ width: 26, height: 26, borderRadius: 0, background: isDone ? '#cc0000' : '#f5f5f5', border: '1px solid ' + (isDone ? '#cc0000' : isNotDone ? '#cc0000' : '#cccccc'), display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'Share Tech Mono, monospace', fontSize: 11, color: isDone ? '#ffffff' : '#888888', flexShrink: 0 }}>
                       {i + 1}
                     </div>
                     <div style={{ flex: 1, fontSize: 13, fontWeight: 700, color: d ? '#f1f5f9' : '#94a3b8', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', fontFamily: 'Nunito, sans-serif' }}>
                       {d?.plan ?? '未記録'}
                     </div>
-                    <span style={{ fontSize: 13, color: isDone ? '#f0c040' : '#f87171' }}>{isDone ? '✦' : isNotDone ? '✕' : '－'}</span>
+                    <span style={{ fontSize: 13, color: isDone ? '#cc0000' : '#888888' }}>{isDone ? '✓' : isNotDone ? '✕' : '－'}</span>
                   </div>
                 );
               })}
@@ -172,9 +172,9 @@ export default function CompletePage() {
           {/* BuddyShare誘導 */}
           <div style={{ background: 'rgba(167,139,250,0.08)', border: '1px solid rgba(167,139,250,0.3)', borderRadius: 20, padding: '22px 20px', textAlign: 'center', marginBottom: 32 }}>
             <div style={{ fontSize: 28, marginBottom: 8 }}>🚀</div>
-            <div style={{ fontFamily: 'Cinzel, serif', fontSize: 15, color: '#f1f5f9', marginBottom: 8, letterSpacing: '0.05em' }}>次のステージへ</div>
+            <div style={{ fontFamily: 'Share Tech Mono, monospace', fontSize: 14, color: '#111111', marginBottom: 8 }}>// 次へ進む</div>
             <div style={{ fontSize: 13, color: '#94a3b8', lineHeight: 1.8, marginBottom: 16, fontWeight: 700 }}>本格的なBuddyShareで<br />仲間と長期的に走り続けよう。</div>
-            <a href='https://myapp-hides-projects-19f80db4.vercel.app/' target='_blank' rel='noopener noreferrer' style={{ display: 'block', padding: '13px', borderRadius: 12, background: 'linear-gradient(135deg, #f0c040, #c49a20)', color: '#0f1729', fontSize: 14, fontWeight: 800, textDecoration: 'none', fontFamily: 'Cinzel, serif', boxShadow: '0 4px 0 #8a6000', letterSpacing: '0.03em' }}>
+            <a href='https://myapp-hides-projects-19f80db4.vercel.app/' target='_blank' rel='noopener noreferrer' style={{ display: 'block', padding: '13px', borderRadius: 0, background: '#cc0000', color: '#ffffff', fontSize: 14, fontWeight: 700, textDecoration: 'none', fontFamily: 'Share Tech Mono, monospace', boxShadow: 'none' }}>
               BuddyShareを試す →
             </a>
             <div style={{ fontSize: 11, color: '#94a3b8', marginTop: 10, fontWeight: 700 }}>パスワード: catcat</div>

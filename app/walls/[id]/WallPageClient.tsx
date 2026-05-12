@@ -66,7 +66,7 @@ const S = {
   borderDim:   '#3a352d',
   textDim:   '#5d574e',
   textWhite: '#d9d0c1',
-  fontHeader: "'Cinzel', 'Noto Serif JP', serif",
+  fontHeader: "'Share Tech Mono', monospace",
   fontBody:   "'Noto Serif JP', serif",
 };
 
@@ -330,7 +330,7 @@ export default function WallPageClient({ challenges, daysMap, profileMap }: Prop
           {HIEROGLYPHS.slice(3).join(' ')}
         </div>
         <p style={{ textAlign: 'center', fontSize: '10px', color: S.textDim, fontFamily: S.fontHeader, letterSpacing: '0.15em', marginTop: '12px', textTransform: 'uppercase' }}>
-          Hagrit — 7日間の修行記録
+          悪魔ダッタ — 7日間の記録
         </p>
       </div>
 
@@ -437,7 +437,7 @@ export default function WallPageClient({ challenges, daysMap, profileMap }: Prop
               }}>
                 <div style={{ flexShrink: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '4px' }}>
                   <img
-                    src="https://hgdwzaqujzjrozcryprg.supabase.co/storage/v1/object/public/post-images/characters/monkey-wizard.png"
+                    src="https://hgdwzaqujzjrozcryprg.supabase.co/storage/v1/object/public/post-images/characters/sakana.png"
                     alt="リアプレイ猿"
                     width={40}
                     height={40}
